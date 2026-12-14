@@ -1,0 +1,2 @@
+Fictional candidate
+Skills: Python, SQL, Git, REST API, Pandas
