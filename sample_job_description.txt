@@ -1,0 +1,1 @@
+Python developer wanted. Required skills: Python, SQL, Git, Django, REST API, Docker, AWS and Pandas.
